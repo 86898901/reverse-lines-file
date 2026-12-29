@@ -1,3 +1,5 @@
+// Scan backward for LF bytes and copy each line's bytes in their original order.
+// This reverses the lines while preserving UTF-8 characters and carriage returns.
 'use strict';
 
 const fs = require('node:fs');
